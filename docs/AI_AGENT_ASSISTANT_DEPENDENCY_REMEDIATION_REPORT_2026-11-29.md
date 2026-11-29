@@ -187,6 +187,27 @@ The previous GitHub Actions runtime annotation identified `actions/checkout@v4` 
 
 Important qualification: the final raw logs still contain unrelated warnings, including Node's `punycode` `DeprecationWarning` and npm package deprecation notices (`rimraf`, `inflight`, `glob`, ESLint 8). Therefore, the evidence supports **no GitHub Actions Node.js 20 action-runtime deprecation warning**, not “no deprecation warning of any kind.”
 
+### 8.1 Remaining raw-log warning remediation assessment
+
+The raw log was independently inspected and the dependency paths were traced with `npm explain`:
+
+| Warning | Source path | Scope | Disposition |
+|---|---|---|---|
+| Node `DEP0040` `punycode` `DeprecationWarning` | GitHub runner/action setup tooling; appears during `setup-node` and post-action hooks | CI/tooling environment; not extension runtime code | Documented; no application-code remediation indicated |
+| `rimraf@3.0.2` deprecated | `eslint@8.57.1` → `file-entry-cache@6.0.1` → `flat-cache@3.2.0` → `rimraf@3.0.2` | Development-only lint tooling | Not upgraded in this remediation; requires a separate ESLint/toolchain compatibility change |
+| `inflight@1.0.6` deprecated | `jest@29.7.0` → Jest reporter/config/runtime `glob@7.2.3` → `inflight@1.0.6` | Development-only test tooling | Not upgraded in this remediation; requires a separate Jest/toolchain compatibility change |
+| `glob@7.2.3` deprecated | Jest 29 transitive dependencies | Development-only test tooling | Same separate Jest upgrade scope |
+| `eslint@8.57.1` deprecated | Root devDependency `eslint: ^8.57.0` | Development-only lint tooling | Separate ESLint 9/flat-config migration scope; not mixed into the dependency-security fix |
+
+Independent audit evidence from the canonical project:
+
+```text
+npm audit --audit-level=moderate
+found 0 vulnerabilities
+```
+
+No remaining warning is a reported moderate/high/critical vulnerability in the current audit. No blind `npm audit fix`, dependency override, or major tooling migration was applied to suppress warnings. These warnings remain transparently documented as follow-up maintenance items, while the security remediation and CI action-runtime remediation remain validated.
+
 ## 9. Final disposition
 
 **COMPLETE — validated and promoted.**
