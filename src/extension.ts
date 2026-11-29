@@ -3,7 +3,6 @@ import { loopEngine } from './loopEngine';
 import { config } from './config';
 import { logger } from './logger';
 import { modelRegistry } from './modelRegistry';
-import { fileManager } from './fileManager';
 import { SidebarProvider, HelpProvider } from './sidebarProvider';
 import { StatusBar } from './statusBar';
 import { AgentMode } from './types';

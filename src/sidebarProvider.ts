@@ -1,7 +1,6 @@
 import * as vscode from 'vscode';
 import { loopEngine } from './loopEngine';
 import { config } from './config';
-import { modelRegistry } from './modelRegistry';
 
 /**
  * Tree item types for the sidebar view.
