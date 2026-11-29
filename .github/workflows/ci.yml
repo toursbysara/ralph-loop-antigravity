@@ -32,4 +32,3 @@ jobs:
 
       - name: Package VSIX
         run: npx @vscode/vsce package --no-dependencies
-        continue-on-error: true
