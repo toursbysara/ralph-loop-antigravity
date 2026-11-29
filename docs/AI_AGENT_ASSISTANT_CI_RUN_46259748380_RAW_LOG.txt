@@ -1,0 +1,647 @@
+﻿build (18)	Set up job	﻿2026-11-29T11:57:12.4093312Z Current runner version: '2.338.2'
+build (18)	Set up job	2026-11-29T11:57:12.4131213Z ##[group]Runner Image Provisioner
+build (18)	Set up job	2026-11-29T11:57:12.4132692Z Hosted Compute Agent
+build (18)	Set up job	2026-11-29T11:57:12.4133722Z Version: 20261111.635
+build (18)	Set up job	2026-11-29T11:57:12.4134974Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build (18)	Set up job	2026-11-29T11:57:12.4136489Z Build Date: 2026-11-11T01:49:01Z
+build (18)	Set up job	2026-11-29T11:57:12.4137752Z Worker ID: {15f73a28-5e5f-4f7b-bd43-3bfbe402fe4a}
+build (18)	Set up job	2026-11-29T11:57:12.4139083Z Region: eastus
+build (18)	Set up job	2026-11-29T11:57:12.4139988Z Cloud: Azure
+build (18)	Set up job	2026-11-29T11:57:12.4141057Z ##[endgroup]
+build (18)	Set up job	2026-11-29T11:57:12.4143428Z ##[group]Operating System
+build (18)	Set up job	2026-11-29T11:57:12.4144617Z Ubuntu
+build (18)	Set up job	2026-11-29T11:57:12.4145911Z 26.04.1
+build (18)	Set up job	2026-11-29T11:57:12.4146789Z LTS
+build (18)	Set up job	2026-11-29T11:57:12.4147762Z ##[endgroup]
+build (18)	Set up job	2026-11-29T11:57:12.4148676Z ##[group]Runner Image
+build (18)	Set up job	2026-11-29T11:57:12.4150371Z Image: ubuntu-26.04
+build (18)	Set up job	2026-11-29T11:57:12.4151409Z Version: 20261122.9.1
+build (18)	Set up job	2026-11-29T11:57:12.4153356Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build (18)	Set up job	2026-11-29T11:57:12.4156682Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build (18)	Set up job	2026-11-29T11:57:12.4158424Z ##[endgroup]
+build (18)	Set up job	2026-11-29T11:57:12.4160645Z ##[group]GITHUB_TOKEN Permissions
+build (18)	Set up job	2026-11-29T11:57:12.4163977Z Contents: read
+build (18)	Set up job	2026-11-29T11:57:12.4165097Z Metadata: read
+build (18)	Set up job	2026-11-29T11:57:12.4166382Z Packages: read
+build (18)	Set up job	2026-11-29T11:57:12.4167446Z ##[endgroup]
+build (18)	Set up job	2026-11-29T11:57:12.4170550Z Secret source: Actions
+build (18)	Set up job	2026-11-29T11:57:12.4172300Z Cache mode: write
+build (18)	Set up job	2026-11-29T11:57:12.4173815Z Prepare workflow directory
+build (18)	Set up job	2026-11-29T11:57:12.4679534Z Prepare all required actions
+build (18)	Set up job	2026-11-29T11:57:12.4753708Z Getting action download info
+build (18)	Set up job	2026-11-29T11:57:12.6398274Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+build (18)	Set up job	2026-11-29T11:57:12.7501552Z Download action repository 'actions/setup-node@v5' (SHA:a0853c24544627f65ddf259abe73b1d18a591444)
+build (18)	Set up job	2026-11-29T11:57:12.9876154Z Complete job name: build (18)
+build (18)	Run actions/checkout@v5	﻿2026-11-29T11:57:13.0734881Z ##[group]Run actions/checkout@v5
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0736009Z with:
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0736546Z   repository: toursbysara/ralph-loop-antigravity
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0740239Z   token: ***
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0740692Z   ssh-strict: true
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0741148Z   ssh-user: git
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0741615Z   persist-credentials: true
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0742121Z   clean: true
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0742592Z   sparse-checkout-cone-mode: true
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0743134Z   fetch-depth: 1
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0743583Z   fetch-tags: false
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0744042Z   show-progress: true
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0744506Z   lfs: false
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0744931Z   submodules: false
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0745525Z   set-safe-directory: true
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0746047Z   allow-unsafe-pr-checkout: false
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.0746821Z ##[endgroup]
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3812362Z Syncing repository: toursbysara/ralph-loop-antigravity
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3815377Z ##[group]Getting Git version info
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3816902Z Working directory is '/home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity'
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3847532Z [command]/usr/bin/git version
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3898676Z git version 2.56.1
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3923434Z ##[endgroup]
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3947469Z Temporarily overriding HOME='/home/runner/work/_temp/d0c6c611-65b0-4003-aa06-ffbec5d22619' before making global git config changes
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3951235Z Adding repository directory to the temporary git global config as a safe directory
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.3971400Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4019175Z Deleting the contents of '/home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity'
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4025005Z ##[group]Initializing the repository
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4031254Z [command]/usr/bin/git init /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4170783Z hint: Using 'master' as the name for the initial branch. This default branch name
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4173615Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4175979Z hint: to use in all of your new repositories, which will suppress this warning,
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4177763Z hint: call:
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4178769Z hint:
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4179975Z hint: 	git config --global init.defaultBranch <name>
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4181547Z hint:
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4182950Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4185082Z hint: 'development'. The just-created branch can be renamed via this command:
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4187076Z hint:
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4188421Z hint: 	git branch -m <name>
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4189617Z hint:
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4191198Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4194749Z Initialized empty Git repository in /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity/.git/
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4204262Z [command]/usr/bin/git remote add origin https://github.com/toursbysara/ralph-loop-antigravity
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4309180Z ##[endgroup]
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4314944Z ##[group]Disabling automatic garbage collection
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4317697Z [command]/usr/bin/git config --local gc.auto 0
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4377358Z ##[endgroup]
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4379332Z ##[group]Setting up auth
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4386280Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.4439286Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.5088145Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.5126584Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.5417265Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.5453906Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.5727448Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.5768675Z ##[endgroup]
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.5777553Z ##[group]Fetching the repository
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.5779357Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2a82f0b71b85267724dbd8db8ee7ed8bbbc4d173:refs/remotes/origin/main
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8261641Z From https://github.com/toursbysara/ralph-loop-antigravity
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8263989Z  * [new ref]         2a82f0b71b85267724dbd8db8ee7ed8bbbc4d173 -> origin/main
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8268338Z ##[endgroup]
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8269902Z ##[group]Determining the checkout info
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8271335Z ##[endgroup]
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8274488Z [command]/usr/bin/git sparse-checkout disable
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8331901Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8362660Z ##[group]Checking out the ref
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8366955Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8471675Z Switched to a new branch 'main'
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8479088Z branch 'main' set up to track 'origin/main'.
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8486285Z ##[endgroup]
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8532552Z [command]/usr/bin/git log -1 --format=%H
+build (18)	Run actions/checkout@v5	2026-11-29T11:57:13.8558223Z 2a82f0b71b85267724dbd8db8ee7ed8bbbc4d173
+build (18)	Setup Node.js 18	﻿2026-11-29T11:57:13.8980853Z ##[group]Run actions/setup-node@v5
+build (18)	Setup Node.js 18	2026-11-29T11:57:13.8982127Z with:
+build (18)	Setup Node.js 18	2026-11-29T11:57:13.8983022Z   node-version: 18
+build (18)	Setup Node.js 18	2026-11-29T11:57:13.8984024Z   always-auth: false
+build (18)	Setup Node.js 18	2026-11-29T11:57:13.8985384Z   check-latest: false
+build (18)	Setup Node.js 18	2026-11-29T11:57:13.8995364Z   token: ***
+build (18)	Setup Node.js 18	2026-11-29T11:57:13.8996364Z   package-manager-cache: true
+build (18)	Setup Node.js 18	2026-11-29T11:57:13.8997495Z ##[endgroup]
+build (18)	Setup Node.js 18	2026-11-29T11:57:14.0901140Z Attempting to download 18...
+build (18)	Setup Node.js 18	2026-11-29T11:57:14.1068812Z (node:2273) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build (18)	Setup Node.js 18	2026-11-29T11:57:14.1073750Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build (18)	Setup Node.js 18	2026-11-29T11:57:14.4450023Z Acquiring 18.20.8 - x64 from https://github.com/actions/node-versions/releases/download/18.20.8-14110393767/node-18.20.8-linux-x64.tar.gz
+build (18)	Setup Node.js 18	2026-11-29T11:57:14.7403419Z Extracting ...
+build (18)	Setup Node.js 18	2026-11-29T11:57:14.7568730Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/a9a4cf13-311c-4194-bbdb-b7eafd8c0756 -f /home/runner/work/_temp/deb181e2-545f-43be-8d50-12c3d1367ee4
+build (18)	Setup Node.js 18	2026-11-29T11:57:15.4043639Z Adding to the cache ...
+build (18)	Setup Node.js 18	2026-11-29T11:57:17.1297704Z ##[group]Environment details
+build (18)	Setup Node.js 18	2026-11-29T11:57:17.4599988Z node: v18.20.8
+build (18)	Setup Node.js 18	2026-11-29T11:57:17.4600887Z npm: 10.8.2
+build (18)	Setup Node.js 18	2026-11-29T11:57:17.4616466Z yarn: 1.22.22
+build (18)	Setup Node.js 18	2026-11-29T11:57:17.4617537Z ##[endgroup]
+build (18)	Install dependencies	﻿2026-11-29T11:57:17.4857549Z ##[group]Run npm ci --ignore-scripts || npm install
+build (18)	Install dependencies	2026-11-29T11:57:17.4858057Z ^[[36;1mnpm ci --ignore-scripts || npm install^[[0m
+build (18)	Install dependencies	2026-11-29T11:57:17.4898240Z shell: /usr/bin/bash -e {0}
+build (18)	Install dependencies	2026-11-29T11:57:17.4898563Z ##[endgroup]
+build (18)	Install dependencies	2026-11-29T11:57:18.1846499Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1847691Z npm warn EBADENGINE   package: '@azure/abort-controller@2.2.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1849070Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1850006Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1850786Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1851345Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1851824Z npm warn EBADENGINE   package: '@azure/core-auth@1.11.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1852316Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1852818Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1853224Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1853593Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1854039Z npm warn EBADENGINE   package: '@azure/core-client@1.11.2',
+build (18)	Install dependencies	2026-11-29T11:57:18.1854484Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1854987Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1855798Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1866218Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1866760Z npm warn EBADENGINE   package: '@azure/core-process@1.0.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1867640Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1868542Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1869653Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1870492Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1871827Z npm warn EBADENGINE   package: '@azure/core-rest-pipeline@1.25.1',
+build (18)	Install dependencies	2026-11-29T11:57:18.1872939Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1874069Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1874824Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1875680Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1876731Z npm warn EBADENGINE   package: '@azure/core-tracing@1.4.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1877540Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1878357Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1879048Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1879597Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1880323Z npm warn EBADENGINE   package: '@azure/core-util@1.14.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1880836Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1881318Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1882048Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1882374Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1882857Z npm warn EBADENGINE   package: '@azure/identity@4.14.1',
+build (18)	Install dependencies	2026-11-29T11:57:18.1883333Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1883811Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1884183Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1884485Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1884877Z npm warn EBADENGINE   package: '@azure/logger@1.4.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1885622Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1886320Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1886688Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1886985Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1887395Z npm warn EBADENGINE   package: '@azure/msal-node@7.2.3',
+build (18)	Install dependencies	2026-11-29T11:57:18.1887824Z npm warn EBADENGINE   required: { node: '>=20' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1888288Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1888709Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1897056Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1898111Z npm warn EBADENGINE   package: '@secretlint/core@10.2.2',
+build (18)	Install dependencies	2026-11-29T11:57:18.1899257Z npm warn EBADENGINE   required: { node: '>=20.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1899999Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1900556Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1901044Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1901727Z npm warn EBADENGINE   package: '@secretlint/secretlint-rule-no-dotenv@10.2.2',
+build (18)	Install dependencies	2026-11-29T11:57:18.1902408Z npm warn EBADENGINE   required: { node: '>=20.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1903053Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1903569Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1904029Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1904719Z npm warn EBADENGINE   package: '@secretlint/secretlint-rule-preset-recommend@10.2.2',
+build (18)	Install dependencies	2026-11-29T11:57:18.1905784Z npm warn EBADENGINE   required: { node: '>=20.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1906481Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1907001Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1907505Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1908190Z npm warn EBADENGINE   package: '@secretlint/source-creator@10.2.2',
+build (18)	Install dependencies	2026-11-29T11:57:18.1908821Z npm warn EBADENGINE   required: { node: '>=20.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1909435Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1909946Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1910391Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1910954Z npm warn EBADENGINE   package: '@secretlint/types@10.2.2',
+build (18)	Install dependencies	2026-11-29T11:57:18.1911531Z npm warn EBADENGINE   required: { node: '>=20.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1912148Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1912655Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1913110Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1913700Z npm warn EBADENGINE   package: 'eslint-visitor-keys@5.0.1',
+build (18)	Install dependencies	2026-11-29T11:57:18.1914378Z npm warn EBADENGINE   required: { node: '^20.19.0 || ^22.13.0 || >=24' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1915058Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1915932Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1916413Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1917009Z npm warn EBADENGINE   package: '@typespec/ts-http-runtime@0.3.11',
+build (18)	Install dependencies	2026-11-29T11:57:18.1917636Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1918242Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1918749Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1919217Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1920091Z npm warn EBADENGINE   package: '@vscode/vsce@4.1.1',
+build (18)	Install dependencies	2026-11-29T11:57:18.1920665Z npm warn EBADENGINE   required: { node: '>= 22' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1921286Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1921800Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1922318Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1922930Z npm warn EBADENGINE   package: 'brace-expansion@5.1.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1923525Z npm warn EBADENGINE   required: { node: '20 || >=22' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1924147Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1924668Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1938184Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1938757Z npm warn EBADENGINE   package: 'entities@9.0.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1939591Z npm warn EBADENGINE   required: { node: '>=20.19.0' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1940700Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1941391Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.1962573Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.1963614Z npm warn EBADENGINE   package: 'is-in-ssh@1.0.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.1965056Z npm warn EBADENGINE   required: { node: '>=20' },
+build (18)	Install dependencies	2026-11-29T11:57:18.1966475Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.1967367Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.2013329Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.2014286Z npm warn EBADENGINE   package: 'marked@18.3.0',
+build (18)	Install dependencies	2026-11-29T11:57:18.2015626Z npm warn EBADENGINE   required: { node: '>= 20' },
+build (18)	Install dependencies	2026-11-29T11:57:18.2016744Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.2017618Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.2027853Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.2028897Z npm warn EBADENGINE   package: 'minimatch@11.0.9',
+build (18)	Install dependencies	2026-11-29T11:57:18.2030099Z npm warn EBADENGINE   required: { node: '20 || >=22' },
+build (18)	Install dependencies	2026-11-29T11:57:18.2031321Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.2032295Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.2033263Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.2034257Z npm warn EBADENGINE   package: 'open@11.0.4',
+build (18)	Install dependencies	2026-11-29T11:57:18.2035442Z npm warn EBADENGINE   required: { node: '>=20' },
+build (18)	Install dependencies	2026-11-29T11:57:18.2036615Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.2037538Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.2038306Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.2039348Z npm warn EBADENGINE   package: 'powershell-utils@0.2.1',
+build (18)	Install dependencies	2026-11-29T11:57:18.2040413Z npm warn EBADENGINE   required: { node: '>=20' },
+build (18)	Install dependencies	2026-11-29T11:57:18.2041536Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.2042440Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:18.2103985Z npm warn EBADENGINE Unsupported engine {
+build (18)	Install dependencies	2026-11-29T11:57:18.2105012Z npm warn EBADENGINE   package: 'wsl-utils@1.0.1',
+build (18)	Install dependencies	2026-11-29T11:57:18.2106226Z npm warn EBADENGINE   required: { node: '>=20' },
+build (18)	Install dependencies	2026-11-29T11:57:18.2107370Z npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+build (18)	Install dependencies	2026-11-29T11:57:18.2126064Z npm warn EBADENGINE }
+build (18)	Install dependencies	2026-11-29T11:57:20.1019398Z npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+build (18)	Install dependencies	2026-11-29T11:57:20.5749394Z npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+build (18)	Install dependencies	2026-11-29T11:57:21.4147572Z npm warn deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
+build (18)	Install dependencies	2026-11-29T11:57:21.4433087Z npm warn deprecated @humanwhocodes/config-array@0.13.0: Use @eslint/config-array instead
+build (18)	Install dependencies	2026-11-29T11:57:21.6382101Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (18)	Install dependencies	2026-11-29T11:57:21.6877135Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (18)	Install dependencies	2026-11-29T11:57:21.6901754Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (18)	Install dependencies	2026-11-29T11:57:21.6906358Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (18)	Install dependencies	2026-11-29T11:57:21.6910526Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (18)	Install dependencies	2026-11-29T11:57:23.0467909Z npm warn deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+build (18)	Install dependencies	2026-11-29T11:57:23.9378646Z 
+build (18)	Install dependencies	2026-11-29T11:57:23.9379416Z added 559 packages, and audited 560 packages in 6s
+build (18)	Install dependencies	2026-11-29T11:57:23.9379774Z 
+build (18)	Install dependencies	2026-11-29T11:57:23.9379983Z 115 packages are looking for funding
+build (18)	Install dependencies	2026-11-29T11:57:23.9380358Z   run `npm fund` for details
+build (18)	Install dependencies	2026-11-29T11:57:23.9390238Z 
+build (18)	Install dependencies	2026-11-29T11:57:23.9390514Z found 0 vulnerabilities
+build (18)	Compile TypeScript	﻿2026-11-29T11:57:23.9703546Z ##[group]Run npm run compile
+build (18)	Compile TypeScript	2026-11-29T11:57:23.9703875Z ^[[36;1mnpm run compile^[[0m
+build (18)	Compile TypeScript	2026-11-29T11:57:23.9738366Z shell: /usr/bin/bash -e {0}
+build (18)	Compile TypeScript	2026-11-29T11:57:23.9738630Z ##[endgroup]
+build (18)	Compile TypeScript	2026-11-29T11:57:24.0985960Z 
+build (18)	Compile TypeScript	2026-11-29T11:57:24.0986551Z > ralph-loop-antigravity@0.1.0 compile
+build (18)	Compile TypeScript	2026-11-29T11:57:24.0986989Z > tsc -p ./
+build (18)	Compile TypeScript	2026-11-29T11:57:24.0987150Z 
+build (18)	Lint	﻿2026-11-29T11:57:25.6196058Z ##[group]Run npm run lint
+build (18)	Lint	2026-11-29T11:57:25.6196393Z ^[[36;1mnpm run lint^[[0m
+build (18)	Lint	2026-11-29T11:57:25.6229687Z shell: /usr/bin/bash -e {0}
+build (18)	Lint	2026-11-29T11:57:25.6229957Z ##[endgroup]
+build (18)	Lint	2026-11-29T11:57:25.7535966Z 
+build (18)	Lint	2026-11-29T11:57:25.7536823Z > ralph-loop-antigravity@0.1.0 lint
+build (18)	Lint	2026-11-29T11:57:25.7537596Z > eslint src --ext ts
+build (18)	Lint	2026-11-29T11:57:25.7537919Z 
+build (18)	Setup Node.js 20 for VSIX packaging	﻿2026-11-29T11:57:27.1098175Z ##[group]Run actions/setup-node@v5
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.1098480Z with:
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.1098681Z   node-version: 20
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.1098895Z   always-auth: false
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.1099114Z   check-latest: false
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.1101365Z   token: ***
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.1101589Z   package-manager-cache: true
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.1101864Z ##[endgroup]
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.2599684Z Attempting to download 20...
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.2705617Z (node:2480) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.2706863Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:27.8300689Z Acquiring 20.20.2 - x64 from https://github.com/actions/node-versions/releases/download/20.20.2-23521894959/node-20.20.2-linux-x64.tar.gz
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:28.1196657Z Extracting ...
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:28.1333958Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/d8ca0f87-32ca-4d8e-b84b-7c7dfaf036dd -f /home/runner/work/_temp/8dee564b-c9ac-40be-b12f-1630a11a6bbe
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:28.7800890Z Adding to the cache ...
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:30.3795601Z ##[group]Environment details
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:30.6025372Z node: v20.20.2
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:30.6026019Z npm: 10.8.2
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:30.6026359Z yarn: 1.22.22
+build (18)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:30.6027357Z ##[endgroup]
+build (18)	Package VSIX	﻿2026-11-29T11:57:30.6218334Z ##[group]Run npx @vscode/vsce package --no-dependencies
+build (18)	Package VSIX	2026-11-29T11:57:30.6218785Z ^[[36;1mnpx @vscode/vsce package --no-dependencies^[[0m
+build (18)	Package VSIX	2026-11-29T11:57:30.6253074Z shell: /usr/bin/bash -e {0}
+build (18)	Package VSIX	2026-11-29T11:57:30.6253333Z ##[endgroup]
+build (18)	Package VSIX	2026-11-29T11:57:31.4190807Z Executing prepublish script 'npm run vscode:prepublish'...
+build (18)	Package VSIX	2026-11-29T11:57:31.5316921Z 
+build (18)	Package VSIX	2026-11-29T11:57:31.5317968Z > ralph-loop-antigravity@0.1.0 vscode:prepublish
+build (18)	Package VSIX	2026-11-29T11:57:31.5336781Z > npm run compile
+build (18)	Package VSIX	2026-11-29T11:57:31.5337204Z 
+build (18)	Package VSIX	2026-11-29T11:57:31.6396612Z 
+build (18)	Package VSIX	2026-11-29T11:57:31.6397191Z > ralph-loop-antigravity@0.1.0 compile
+build (18)	Package VSIX	2026-11-29T11:57:31.6397593Z > tsc -p ./
+build (18)	Package VSIX	2026-11-29T11:57:31.6397747Z 
+build (18)	Package VSIX	2026-11-29T11:57:33.1948165Z ^[[1m^[[34mFiles included in the VSIX:
+build (18)	Package VSIX	2026-11-29T11:57:33.1948701Z ^[[39m^[[22mralph-loop-antigravity-0.1.0.vsix
+build (18)	Package VSIX	2026-11-29T11:57:33.1949078Z ├─ [Content_Types].xml 
+build (18)	Package VSIX	2026-11-29T11:57:33.1949374Z ├─ extension.vsixmanifest 
+build (18)	Package VSIX	2026-11-29T11:57:33.1949633Z └─ extension/
+build (18)	Package VSIX	2026-11-29T11:57:33.1949926Z    ├─ LICENSE.txt [1.04 KB]
+build (18)	Package VSIX	2026-11-29T11:57:33.1950259Z    ├─ changelog.md 
+build (18)	Package VSIX	2026-11-29T11:57:33.1950521Z    ├─ package.json [9.84 KB]
+build (18)	Package VSIX	2026-11-29T11:57:33.1950782Z    ├─ readme.md 
+build (18)	Package VSIX	2026-11-29T11:57:33.1951054Z    ├─ out/ (26 files) [91.29 KB]
+build (18)	Package VSIX	2026-11-29T11:57:33.1951371Z    └─ resources/ (2 files) [8.01 KB]
+build (18)	Package VSIX	2026-11-29T11:57:33.1951545Z 
+build (18)	Package VSIX	2026-11-29T11:57:33.1951731Z => Run vsce ls --tree to see all included files.
+build (18)	Package VSIX	2026-11-29T11:57:33.1951945Z 
+build (18)	Package VSIX	2026-11-29T11:57:33.2801251Z Packaged: /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity/ralph-loop-antigravity-0.1.0.vsix (34 files, 47.94 KB)
+build (18)	Post Setup Node.js 20 for VSIX packaging	﻿2026-11-29T11:57:33.3057767Z Post job cleanup.
+build (18)	Post Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:33.4347246Z (node:2574) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build (18)	Post Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:33.4348333Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build (18)	Post Setup Node.js 18	﻿2026-11-29T11:57:33.4560101Z Post job cleanup.
+build (18)	Post Setup Node.js 18	2026-11-29T11:57:33.5930260Z (node:2582) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build (18)	Post Setup Node.js 18	2026-11-29T11:57:33.5931787Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build (18)	Post Run actions/checkout@v5	﻿2026-11-29T11:57:33.6110817Z Post job cleanup.
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7084574Z [command]/usr/bin/git version
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7132546Z git version 2.56.1
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7178055Z Temporarily overriding HOME='/home/runner/work/_temp/344cdc49-454c-4a11-84d3-f37b238fa5da' before making global git config changes
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7179542Z Adding repository directory to the temporary git global config as a safe directory
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7183882Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7227907Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7266125Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7590182Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7619192Z http.https://github.com/.extraheader
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7632801Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.7674929Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.8004010Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build (18)	Post Run actions/checkout@v5	2026-11-29T11:57:33.8048668Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build (18)	Complete job	﻿2026-11-29T11:57:33.8537946Z Cleaning up orphan processes
+build (20)	Set up job	﻿2026-11-29T11:57:12.9416022Z Current runner version: '2.338.2'
+build (20)	Set up job	2026-11-29T11:57:12.9440542Z ##[group]Runner Image Provisioner
+build (20)	Set up job	2026-11-29T11:57:12.9441355Z Hosted Compute Agent
+build (20)	Set up job	2026-11-29T11:57:12.9441913Z Version: 20261111.635
+build (20)	Set up job	2026-11-29T11:57:12.9442467Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build (20)	Set up job	2026-11-29T11:57:12.9443066Z Build Date: 2026-11-11T01:49:01Z
+build (20)	Set up job	2026-11-29T11:57:12.9443881Z Worker ID: {3ad2e2d3-7c41-45b4-936f-dcde1874bc55}
+build (20)	Set up job	2026-11-29T11:57:12.9444510Z Region: centralus
+build (20)	Set up job	2026-11-29T11:57:12.9445001Z Cloud: Azure
+build (20)	Set up job	2026-11-29T11:57:12.9445437Z ##[endgroup]
+build (20)	Set up job	2026-11-29T11:57:12.9446622Z ##[group]Operating System
+build (20)	Set up job	2026-11-29T11:57:12.9447150Z Ubuntu
+build (20)	Set up job	2026-11-29T11:57:12.9447629Z 26.04.1
+build (20)	Set up job	2026-11-29T11:57:12.9448139Z LTS
+build (20)	Set up job	2026-11-29T11:57:12.9448557Z ##[endgroup]
+build (20)	Set up job	2026-11-29T11:57:12.9449064Z ##[group]Runner Image
+build (20)	Set up job	2026-11-29T11:57:12.9449566Z Image: ubuntu-26.04
+build (20)	Set up job	2026-11-29T11:57:12.9450060Z Version: 20261122.9.1
+build (20)	Set up job	2026-11-29T11:57:12.9450959Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build (20)	Set up job	2026-11-29T11:57:12.9452681Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build (20)	Set up job	2026-11-29T11:57:12.9453704Z ##[endgroup]
+build (20)	Set up job	2026-11-29T11:57:12.9454787Z ##[group]GITHUB_TOKEN Permissions
+build (20)	Set up job	2026-11-29T11:57:12.9456535Z Contents: read
+build (20)	Set up job	2026-11-29T11:57:12.9457110Z Metadata: read
+build (20)	Set up job	2026-11-29T11:57:12.9457596Z Packages: read
+build (20)	Set up job	2026-11-29T11:57:12.9458112Z ##[endgroup]
+build (20)	Set up job	2026-11-29T11:57:12.9459816Z Secret source: Actions
+build (20)	Set up job	2026-11-29T11:57:12.9460639Z Cache mode: write
+build (20)	Set up job	2026-11-29T11:57:12.9461397Z Prepare workflow directory
+build (20)	Set up job	2026-11-29T11:57:12.9723463Z Prepare all required actions
+build (20)	Set up job	2026-11-29T11:57:12.9763086Z Getting action download info
+build (20)	Set up job	2026-11-29T11:57:13.1699181Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+build (20)	Set up job	2026-11-29T11:57:13.2456560Z Download action repository 'actions/setup-node@v5' (SHA:a0853c24544627f65ddf259abe73b1d18a591444)
+build (20)	Set up job	2026-11-29T11:57:13.4309252Z Complete job name: build (20)
+build (20)	Run actions/checkout@v5	﻿2026-11-29T11:57:13.4935890Z ##[group]Run actions/checkout@v5
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4936555Z with:
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4936967Z   repository: toursbysara/ralph-loop-antigravity
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4940114Z   token: ***
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4940476Z   ssh-strict: true
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4940840Z   ssh-user: git
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4941205Z   persist-credentials: true
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4941600Z   clean: true
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4941965Z   sparse-checkout-cone-mode: true
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4942382Z   fetch-depth: 1
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4942729Z   fetch-tags: false
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4943085Z   show-progress: true
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4943453Z   lfs: false
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4943937Z   submodules: false
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4944345Z   set-safe-directory: true
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4944751Z   allow-unsafe-pr-checkout: false
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.4945316Z ##[endgroup]
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7490189Z Syncing repository: toursbysara/ralph-loop-antigravity
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7492618Z ##[group]Getting Git version info
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7494094Z Working directory is '/home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity'
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7495324Z [command]/usr/bin/git version
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7505960Z git version 2.56.1
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7520741Z ##[endgroup]
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7533059Z Temporarily overriding HOME='/home/runner/work/_temp/b1bc0b4c-f393-48bb-9c0d-ca0ac0e93bec' before making global git config changes
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7535390Z Adding repository directory to the temporary git global config as a safe directory
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7537540Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7596212Z Deleting the contents of '/home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity'
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7600649Z ##[group]Initializing the repository
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7604767Z [command]/usr/bin/git init /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7702861Z hint: Using 'master' as the name for the initial branch. This default branch name
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7704772Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7705673Z hint: to use in all of your new repositories, which will suppress this warning,
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7706414Z hint: call:
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7706845Z hint:
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7707514Z hint: 	git config --global init.defaultBranch <name>
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7708128Z hint:
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7708682Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7709524Z hint: 'development'. The just-created branch can be renamed via this command:
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7710314Z hint:
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7710751Z hint: 	git branch -m <name>
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7711236Z hint:
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7711829Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7716077Z Initialized empty Git repository in /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity/.git/
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7724043Z [command]/usr/bin/git remote add origin https://github.com/toursbysara/ralph-loop-antigravity
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7774614Z ##[endgroup]
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7775967Z ##[group]Disabling automatic garbage collection
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7777539Z [command]/usr/bin/git config --local gc.auto 0
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7809273Z ##[endgroup]
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7810356Z ##[group]Setting up auth
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7815063Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.7846676Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.8266852Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.8322707Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.8537034Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.8566332Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.8794457Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.8828200Z ##[endgroup]
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.8828904Z ##[group]Fetching the repository
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:13.8835474Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2a82f0b71b85267724dbd8db8ee7ed8bbbc4d173:refs/remotes/origin/main
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2160219Z From https://github.com/toursbysara/ralph-loop-antigravity
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2161726Z  * [new ref]         2a82f0b71b85267724dbd8db8ee7ed8bbbc4d173 -> origin/main
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2164447Z ##[endgroup]
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2165542Z ##[group]Determining the checkout info
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2167406Z ##[endgroup]
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2172796Z [command]/usr/bin/git sparse-checkout disable
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2220004Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2245843Z ##[group]Checking out the ref
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2255210Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2335641Z Switched to a new branch 'main'
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2340372Z branch 'main' set up to track 'origin/main'.
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2344970Z ##[endgroup]
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2382300Z [command]/usr/bin/git log -1 --format=%H
+build (20)	Run actions/checkout@v5	2026-11-29T11:57:14.2402687Z 2a82f0b71b85267724dbd8db8ee7ed8bbbc4d173
+build (20)	Setup Node.js 20	﻿2026-11-29T11:57:14.2658653Z ##[group]Run actions/setup-node@v5
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.2659163Z with:
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.2659525Z   node-version: 20
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.2659914Z   always-auth: false
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.2660480Z   check-latest: false
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.2663846Z   token: ***
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.2664240Z   package-manager-cache: true
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.2664684Z ##[endgroup]
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.3921218Z Attempting to download 20...
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.4002464Z (node:2201) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build (20)	Setup Node.js 20	2026-11-29T11:57:14.4003737Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build (20)	Setup Node.js 20	2026-11-29T11:57:15.0306532Z Acquiring 20.20.2 - x64 from https://github.com/actions/node-versions/releases/download/20.20.2-23521894959/node-20.20.2-linux-x64.tar.gz
+build (20)	Setup Node.js 20	2026-11-29T11:57:15.4480771Z Extracting ...
+build (20)	Setup Node.js 20	2026-11-29T11:57:15.4596246Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/8b41fca7-25b5-46fc-9f74-c1de29a775b8 -f /home/runner/work/_temp/5fc50483-1e9f-4d6d-9d0c-9753325a948b
+build (20)	Setup Node.js 20	2026-11-29T11:57:16.0030792Z Adding to the cache ...
+build (20)	Setup Node.js 20	2026-11-29T11:57:17.6889466Z ##[group]Environment details
+build (20)	Setup Node.js 20	2026-11-29T11:57:17.8748518Z node: v20.20.2
+build (20)	Setup Node.js 20	2026-11-29T11:57:17.8749072Z npm: 10.8.2
+build (20)	Setup Node.js 20	2026-11-29T11:57:17.8749324Z yarn: 1.22.22
+build (20)	Setup Node.js 20	2026-11-29T11:57:17.8750018Z ##[endgroup]
+build (20)	Install dependencies	﻿2026-11-29T11:57:17.8928425Z ##[group]Run npm ci --ignore-scripts || npm install
+build (20)	Install dependencies	2026-11-29T11:57:17.8928818Z ^[[36;1mnpm ci --ignore-scripts || npm install^[[0m
+build (20)	Install dependencies	2026-11-29T11:57:17.8963076Z shell: /usr/bin/bash -e {0}
+build (20)	Install dependencies	2026-11-29T11:57:17.8963319Z ##[endgroup]
+build (20)	Install dependencies	2026-11-29T11:57:18.2591606Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2592390Z npm warn EBADENGINE   package: '@azure/abort-controller@2.2.0',
+build (20)	Install dependencies	2026-11-29T11:57:18.2593031Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2593757Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2594232Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2594646Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2595160Z npm warn EBADENGINE   package: '@azure/core-auth@1.11.0',
+build (20)	Install dependencies	2026-11-29T11:57:18.2595759Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2596325Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2596782Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2597207Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2597712Z npm warn EBADENGINE   package: '@azure/core-client@1.11.2',
+build (20)	Install dependencies	2026-11-29T11:57:18.2598208Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2598576Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2598858Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2599183Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2599585Z npm warn EBADENGINE   package: '@azure/core-process@1.0.0',
+build (20)	Install dependencies	2026-11-29T11:57:18.2599965Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2600324Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2600616Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2600863Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2601226Z npm warn EBADENGINE   package: '@azure/core-rest-pipeline@1.25.1',
+build (20)	Install dependencies	2026-11-29T11:57:18.2601581Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2602007Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2602315Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2602573Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2602961Z npm warn EBADENGINE   package: '@azure/core-tracing@1.4.0',
+build (20)	Install dependencies	2026-11-29T11:57:18.2603319Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2603925Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2604228Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2604475Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2604793Z npm warn EBADENGINE   package: '@azure/core-util@1.14.0',
+build (20)	Install dependencies	2026-11-29T11:57:18.2605118Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2605462Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2606091Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2606339Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2606663Z npm warn EBADENGINE   package: '@azure/identity@4.14.1',
+build (20)	Install dependencies	2026-11-29T11:57:18.2606999Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2607349Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2607627Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2607851Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2608150Z npm warn EBADENGINE   package: '@azure/logger@1.4.0',
+build (20)	Install dependencies	2026-11-29T11:57:18.2608476Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2608823Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2609102Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2616900Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2617304Z npm warn EBADENGINE   package: '@typespec/ts-http-runtime@0.3.11',
+build (20)	Install dependencies	2026-11-29T11:57:18.2617712Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2618278Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2618972Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:18.2619266Z npm warn EBADENGINE Unsupported engine {
+build (20)	Install dependencies	2026-11-29T11:57:18.2619580Z npm warn EBADENGINE   package: '@vscode/vsce@4.1.1',
+build (20)	Install dependencies	2026-11-29T11:57:18.2619907Z npm warn EBADENGINE   required: { node: '>= 22' },
+build (20)	Install dependencies	2026-11-29T11:57:18.2620262Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+build (20)	Install dependencies	2026-11-29T11:57:18.2620540Z npm warn EBADENGINE }
+build (20)	Install dependencies	2026-11-29T11:57:19.5329480Z npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+build (20)	Install dependencies	2026-11-29T11:57:19.9405789Z npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+build (20)	Install dependencies	2026-11-29T11:57:20.4659270Z npm warn deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
+build (20)	Install dependencies	2026-11-29T11:57:20.4855658Z npm warn deprecated @humanwhocodes/config-array@0.13.0: Use @eslint/config-array instead
+build (20)	Install dependencies	2026-11-29T11:57:20.6484673Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (20)	Install dependencies	2026-11-29T11:57:20.6796332Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (20)	Install dependencies	2026-11-29T11:57:20.6799265Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (20)	Install dependencies	2026-11-29T11:57:20.6802204Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (20)	Install dependencies	2026-11-29T11:57:20.6883106Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+build (20)	Install dependencies	2026-11-29T11:57:21.6520656Z npm warn deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+build (20)	Install dependencies	2026-11-29T11:57:22.1568571Z 
+build (20)	Install dependencies	2026-11-29T11:57:22.1569315Z added 559 packages, and audited 560 packages in 4s
+build (20)	Install dependencies	2026-11-29T11:57:22.1569997Z 
+build (20)	Install dependencies	2026-11-29T11:57:22.1570203Z 115 packages are looking for funding
+build (20)	Install dependencies	2026-11-29T11:57:22.1570573Z   run `npm fund` for details
+build (20)	Install dependencies	2026-11-29T11:57:22.1577560Z 
+build (20)	Install dependencies	2026-11-29T11:57:22.1577927Z found 0 vulnerabilities
+build (20)	Compile TypeScript	﻿2026-11-29T11:57:22.1841469Z ##[group]Run npm run compile
+build (20)	Compile TypeScript	2026-11-29T11:57:22.1841735Z ^[[36;1mnpm run compile^[[0m
+build (20)	Compile TypeScript	2026-11-29T11:57:22.1873453Z shell: /usr/bin/bash -e {0}
+build (20)	Compile TypeScript	2026-11-29T11:57:22.1873857Z ##[endgroup]
+build (20)	Compile TypeScript	2026-11-29T11:57:22.2758453Z 
+build (20)	Compile TypeScript	2026-11-29T11:57:22.2758991Z > ralph-loop-antigravity@0.1.0 compile
+build (20)	Compile TypeScript	2026-11-29T11:57:22.2759302Z > tsc -p ./
+build (20)	Compile TypeScript	2026-11-29T11:57:22.2759413Z 
+build (20)	Lint	﻿2026-11-29T11:57:23.3978202Z ##[group]Run npm run lint
+build (20)	Lint	2026-11-29T11:57:23.3978447Z ^[[36;1mnpm run lint^[[0m
+build (20)	Lint	2026-11-29T11:57:23.4007500Z shell: /usr/bin/bash -e {0}
+build (20)	Lint	2026-11-29T11:57:23.4007719Z ##[endgroup]
+build (20)	Lint	2026-11-29T11:57:23.4903487Z 
+build (20)	Lint	2026-11-29T11:57:23.4904033Z > ralph-loop-antigravity@0.1.0 lint
+build (20)	Lint	2026-11-29T11:57:23.4904339Z > eslint src --ext ts
+build (20)	Lint	2026-11-29T11:57:23.4904460Z 
+build (20)	Setup Node.js 20 for VSIX packaging	﻿2026-11-29T11:57:24.4943293Z ##[group]Run actions/setup-node@v5
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.4943754Z with:
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.4943924Z   node-version: 20
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.4944096Z   always-auth: false
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.4944270Z   check-latest: false
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.4946152Z   token: ***
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.4946328Z   package-manager-cache: true
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.4946531Z ##[endgroup]
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.6108836Z (node:2293) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.6109531Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.6114749Z Found in cache @ /opt/hostedtoolcache/node/20.20.2/x64
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.6115291Z ##[group]Environment details
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.7752222Z node: v20.20.2
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.7752688Z npm: 10.8.2
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.7752979Z yarn: 1.22.22
+build (20)	Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:24.7753839Z ##[endgroup]
+build (20)	Package VSIX	﻿2026-11-29T11:57:24.7865852Z ##[group]Run npx @vscode/vsce package --no-dependencies
+build (20)	Package VSIX	2026-11-29T11:57:24.7866199Z ^[[36;1mnpx @vscode/vsce package --no-dependencies^[[0m
+build (20)	Package VSIX	2026-11-29T11:57:24.7895138Z shell: /usr/bin/bash -e {0}
+build (20)	Package VSIX	2026-11-29T11:57:24.7895353Z ##[endgroup]
+build (20)	Package VSIX	2026-11-29T11:57:25.3741699Z Executing prepublish script 'npm run vscode:prepublish'...
+build (20)	Package VSIX	2026-11-29T11:57:25.4649421Z 
+build (20)	Package VSIX	2026-11-29T11:57:25.4650134Z > ralph-loop-antigravity@0.1.0 vscode:prepublish
+build (20)	Package VSIX	2026-11-29T11:57:25.4650656Z > npm run compile
+build (20)	Package VSIX	2026-11-29T11:57:25.4650813Z 
+build (20)	Package VSIX	2026-11-29T11:57:25.5507557Z 
+build (20)	Package VSIX	2026-11-29T11:57:25.5508179Z > ralph-loop-antigravity@0.1.0 compile
+build (20)	Package VSIX	2026-11-29T11:57:25.5508496Z > tsc -p ./
+build (20)	Package VSIX	2026-11-29T11:57:25.5508600Z 
+build (20)	Package VSIX	2026-11-29T11:57:26.7151054Z ^[[1m^[[34mFiles included in the VSIX:
+build (20)	Package VSIX	2026-11-29T11:57:26.7151522Z ^[[39m^[[22mralph-loop-antigravity-0.1.0.vsix
+build (20)	Package VSIX	2026-11-29T11:57:26.7151853Z ├─ [Content_Types].xml 
+build (20)	Package VSIX	2026-11-29T11:57:26.7152111Z ├─ extension.vsixmanifest 
+build (20)	Package VSIX	2026-11-29T11:57:26.7152334Z └─ extension/
+build (20)	Package VSIX	2026-11-29T11:57:26.7152549Z    ├─ LICENSE.txt [1.04 KB]
+build (20)	Package VSIX	2026-11-29T11:57:26.7152860Z    ├─ changelog.md 
+build (20)	Package VSIX	2026-11-29T11:57:26.7153083Z    ├─ package.json [9.84 KB]
+build (20)	Package VSIX	2026-11-29T11:57:26.7153302Z    ├─ readme.md 
+build (20)	Package VSIX	2026-11-29T11:57:26.7153646Z    ├─ out/ (26 files) [91.29 KB]
+build (20)	Package VSIX	2026-11-29T11:57:26.7153924Z    └─ resources/ (2 files) [8.01 KB]
+build (20)	Package VSIX	2026-11-29T11:57:26.7154066Z 
+build (20)	Package VSIX	2026-11-29T11:57:26.7154226Z => Run vsce ls --tree to see all included files.
+build (20)	Package VSIX	2026-11-29T11:57:26.7154398Z 
+build (20)	Package VSIX	2026-11-29T11:57:26.7791119Z Packaged: /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity/ralph-loop-antigravity-0.1.0.vsix (34 files, 47.94 KB)
+build (20)	Post Setup Node.js 20 for VSIX packaging	﻿2026-11-29T11:57:26.8027646Z Post job cleanup.
+build (20)	Post Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:26.9049161Z (node:2381) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build (20)	Post Setup Node.js 20 for VSIX packaging	2026-11-29T11:57:26.9049897Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build (20)	Post Setup Node.js 20	﻿2026-11-29T11:57:26.9185420Z Post job cleanup.
+build (20)	Post Setup Node.js 20	2026-11-29T11:57:27.0283484Z (node:2389) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build (20)	Post Setup Node.js 20	2026-11-29T11:57:27.0285179Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build (20)	Post Run actions/checkout@v5	﻿2026-11-29T11:57:27.0457809Z Post job cleanup.
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1192748Z [command]/usr/bin/git version
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1233624Z git version 2.56.1
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1272188Z Temporarily overriding HOME='/home/runner/work/_temp/80f9c9c5-5d00-4c51-adc1-b672cbdf8b97' before making global git config changes
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1282749Z Adding repository directory to the temporary git global config as a safe directory
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1284333Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ralph-loop-antigravity/ralph-loop-antigravity
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1314682Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1348051Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1615512Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1639685Z http.https://github.com/.extraheader
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1648584Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1679121Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1953960Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build (20)	Post Run actions/checkout@v5	2026-11-29T11:57:27.1989562Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build (20)	Complete job	﻿2026-11-29T11:57:27.2370509Z Cleaning up orphan processes
