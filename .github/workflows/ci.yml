@@ -30,5 +30,10 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Setup Node.js 20 for VSIX packaging
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
       - name: Package VSIX
         run: npx @vscode/vsce package --no-dependencies
