@@ -1,0 +1,16 @@
+.vscode/**
+.github/**
+.git/**
+.gitignore
+docs/**
+src/**
+test/**
+node_modules/**
+out/**/*.map
+*.ts
+*.test.*
+tsconfig.json
+jest.config.js
+.eslintrc.json
+*.vsix
+npm-debug.log*
