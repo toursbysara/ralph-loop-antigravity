@@ -214,10 +214,10 @@ The follow-up maintenance issues were independently read from the fork with `gh 
 
 | Issue | Scope verification | Acceptance criteria verification | Labels |
 |---|---|---|---|
-| [#1 ESLint 9 and flat config](https://github.com/toursbysara/ralph-loop-antigravity/issues/1) | Upgrade ESLint 8.57.1 to 9.x, migrate `.eslintrc.json` to flat config, preserve rules/source behavior, update lockfile, keep Node 18/20 CI green | Local lint pass; Node 18/20 lint pass; no new moderate/high/critical vulnerabilities; existing remediation and packaging unchanged | None assigned at verification time |
-| [#2 Jest/toolchain upgrade](https://github.com/toursbysara/ralph-loop-antigravity/issues/2) | Assess Jest/ts-jest upgrade to remove or document `glob@7.2.3`/`inflight@1.0.6`, preserve tests and Node 18/20 CI, update lockfile | Existing tests pass without reducing assertions/coverage; Node 18/20 test pass; deprecated chain removed or documented; no new moderate/high/critical vulnerabilities; existing remediation and packaging unchanged | None assigned at verification time |
+| [#1 ESLint 9 and flat config](https://github.com/toursbysara/ralph-loop-antigravity/issues/1) | Upgrade ESLint 8.57.1 to 9.x, migrate `.eslintrc.json` to flat config, preserve rules/source behavior, update lockfile, keep Node 18/20 CI green | Local lint pass; Node 18/20 lint pass; no new moderate/high/critical vulnerabilities; existing remediation and packaging unchanged | `maintenance`, `dependencies` |
+| [#2 Jest/toolchain upgrade](https://github.com/toursbysara/ralph-loop-antigravity/issues/2) | Assess Jest/ts-jest upgrade to remove or document `glob@7.2.3`/`inflight@1.0.6`, preserve tests and Node 18/20 CI, update lockfile | Existing tests pass without reducing assertions/coverage; Node 18/20 test pass; deprecated chain removed or documented; no new moderate/high/critical vulnerabilities; existing remediation and packaging unchanged | `maintenance`, `dependencies` |
 
-Both issues were confirmed `OPEN`, authored by `toursbysara`, and include the raw-log/report evidence paths. No label was silently inferred or added; the absence of labels is recorded explicitly.
+Both issues were confirmed `OPEN`, authored by `toursbysara`, include the raw-log/report evidence paths, and now carry the independently verified `maintenance` and `dependencies` labels.
 
 ## 9. Final disposition
 
